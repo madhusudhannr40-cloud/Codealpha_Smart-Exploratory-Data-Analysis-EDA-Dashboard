@@ -1,0 +1,6 @@
+{
+  "name": "Smart Exploratory Data Analysis (EDA) Dashboard",
+  "description": "An interactive exploratory data analysis web application for CSV profiling, data cleaning, descriptive statistics, visualizations, IQR outlier detection, Pearson correlation, and downloadable reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
